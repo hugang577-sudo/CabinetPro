@@ -1,0 +1,19 @@
+@layer theme, base, clerk, components, utilities; /* Ensure Clerk is compatible with Tailwind CSS v4 */
+
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-900: #2c1810;
+  --color-brand-800: #3d2317;
+  --color-brand-700: #4e2e1e;
+  --color-brand-600: #6b3a22;
+  --color-brand-500: #8b4513;
+  --color-brand-400: #a0522d;
+  --color-brand-300: #cd853f;
+  --color-brand-200: #deb887;
+  --color-brand-100: #f5e6d3;
+  --color-brand-50: #faf6f1;
+  --color-accent-500: #c8a961;
+  --color-accent-400: #d4bd7a;
+  --color-accent-300: #e0d19a;
+}

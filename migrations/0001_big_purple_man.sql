@@ -1,0 +1,20 @@
+CREATE TABLE "cabinet_config" (
+	"id" serial PRIMARY KEY NOT NULL,
+	"user_id" varchar(256) NOT NULL,
+	"name" varchar(256) DEFAULT '未命名橱柜' NOT NULL,
+	"width" real DEFAULT 800 NOT NULL,
+	"height" real DEFAULT 2000 NOT NULL,
+	"depth" real DEFAULT 400 NOT NULL,
+	"material" varchar(64) DEFAULT 'solid_oak' NOT NULL,
+	"color_hex" varchar(7) DEFAULT '#8B4513' NOT NULL,
+	"finish_type" varchar(64) DEFAULT 'matte' NOT NULL,
+	"door_style" varchar(64) DEFAULT 'glass_door' NOT NULL,
+	"door_count" integer DEFAULT 2 NOT NULL,
+	"shelves" jsonb DEFAULT '[0.25,0.5,0.75]'::jsonb NOT NULL,
+	"panel_thickness" real DEFAULT 18 NOT NULL,
+	"is_public" boolean DEFAULT false NOT NULL,
+	"share_token" varchar(64),
+	"screenshot_url" text,
+	"updated_at" timestamp DEFAULT now() NOT NULL,
+	"created_at" timestamp DEFAULT now() NOT NULL
+);
