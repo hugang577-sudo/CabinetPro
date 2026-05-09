@@ -19,7 +19,7 @@ function SliderField(props: {
   onChange: (value: number) => void;
 }) {
   return (
-    <label className="flex flex-col gap-1">
+    <label aria-label={props.label} className="flex flex-col gap-1">
       <span className="flex justify-between text-xs text-gray-600">
         <span>{props.label}</span>
         <span className="font-mono">

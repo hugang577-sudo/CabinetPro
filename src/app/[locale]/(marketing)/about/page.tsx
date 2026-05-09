@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import Image from 'next/image';
 import { SectionHeading } from '@/components/SectionHeading';
 
 type AboutPageProps = {
@@ -27,9 +28,19 @@ export default async function AboutPage(props: AboutPageProps) {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading title={t('title')} subtitle={t('subtitle')} />
 
-          <div className="mt-12 max-w-3xl">
-            <h3 className="text-2xl font-bold text-brand-900">{t('story_title')}</h3>
-            <p className="mt-4 leading-relaxed text-brand-700">{t('story_content')}</p>
+          <div className="mt-12 grid items-center gap-12 lg:grid-cols-2">
+            <div>
+              <h3 className="text-2xl font-bold text-brand-900">{t('story_title')}</h3>
+              <p className="mt-4 leading-relaxed text-brand-700">{t('story_content')}</p>
+            </div>
+            <div className="relative aspect-[2/1] overflow-hidden rounded-xl bg-brand-50">
+              <Image
+                src="/assets/images/placeholders/about-factory.svg"
+                alt="Workshop"
+                fill
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f0e6d6"/>
+  <rect x="110" y="60" width="180" height="280" rx="4" fill="#c4a070" stroke="#8b6914" stroke-width="4"/>
+  <!-- Door panels -->
+  <rect x="120" y="75" width="75" height="250" rx="3" fill="#d4b890" stroke="#8b6914" stroke-width="2"/>
+  <rect x="205" y="75" width="75" height="250" rx="3" fill="#d4b890" stroke="#8b6914" stroke-width="2"/>
+  <!-- Inner panels -->
+  <rect x="130" y="90" width="55" height="100" rx="2" fill="#c4a070" stroke="#a08060" stroke-width="1"/>
+  <rect x="130" y="210" width="55" height="100" rx="2" fill="#c4a070" stroke="#a08060" stroke-width="1"/>
+  <rect x="215" y="90" width="55" height="100" rx="2" fill="#c4a070" stroke="#a08060" stroke-width="1"/>
+  <rect x="215" y="210" width="55" height="100" rx="2" fill="#c4a070" stroke="#a08060" stroke-width="1"/>
+  <!-- Handles -->
+  <circle cx="190" cy="200" r="5" fill="#c8961e"/>
+  <circle cx="210" cy="200" r="5" fill="#c8961e"/>
+  <text x="200" y="375" text-anchor="middle" font-family="system-ui" font-size="14" fill="#8b6914" opacity="0.6">Sample Cabinet</text>
+</svg>

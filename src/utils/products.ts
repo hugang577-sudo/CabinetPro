@@ -5,11 +5,15 @@ export const productCategories = [
     descriptionKey: 'wooden_windows_description',
     metaTitleKey: 'meta_title_wooden_windows',
     metaDescriptionKey: 'meta_description_wooden_windows',
+    image: '/assets/images/placeholders/category-wooden-windows.svg',
     products: [
-      { nameKey: 'window_shop' },
-      { nameKey: 'window_mall' },
-      { nameKey: 'window_brand' },
-      { nameKey: 'window_seasonal' },
+      { nameKey: 'window_shop', image: '/assets/images/placeholders/product-window-shop.svg' },
+      { nameKey: 'window_mall', image: '/assets/images/placeholders/product-window-mall.svg' },
+      { nameKey: 'window_brand', image: '/assets/images/placeholders/product-window-brand.svg' },
+      {
+        nameKey: 'window_seasonal',
+        image: '/assets/images/placeholders/product-window-seasonal.svg',
+      },
     ],
     featureKeys: [
       'feature_solid_wood',
@@ -26,11 +30,24 @@ export const productCategories = [
     descriptionKey: 'wooden_cabinets_description',
     metaTitleKey: 'meta_title_wooden_cabinets',
     metaDescriptionKey: 'meta_description_wooden_cabinets',
+    image: '/assets/images/placeholders/category-wooden-cabinets.svg',
     products: [
-      { nameKey: 'cabinet_display' },
-      { nameKey: 'cabinet_sample' },
-      { nameKey: 'cabinet_boutique' },
-      { nameKey: 'cabinet_island' },
+      {
+        nameKey: 'cabinet_display',
+        image: '/assets/images/placeholders/product-cabinet-display.svg',
+      },
+      {
+        nameKey: 'cabinet_sample',
+        image: '/assets/images/placeholders/product-cabinet-sample.svg',
+      },
+      {
+        nameKey: 'cabinet_boutique',
+        image: '/assets/images/placeholders/product-cabinet-boutique.svg',
+      },
+      {
+        nameKey: 'cabinet_island',
+        image: '/assets/images/placeholders/product-cabinet-island.svg',
+      },
     ],
     featureKeys: [
       'feature_solid_wood',

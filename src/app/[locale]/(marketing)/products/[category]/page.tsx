@@ -66,7 +66,11 @@ export default async function ProductCategoryPage(props: CategoryPageProps) {
           <div className="mt-8">
             <ProductGrid>
               {cat.products.map((product) => (
-                <ProductCard key={product.nameKey} title={t(product.nameKey)} />
+                <ProductCard
+                  key={product.nameKey}
+                  title={t(product.nameKey)}
+                  image={product.image}
+                />
               ))}
             </ProductGrid>
           </div>

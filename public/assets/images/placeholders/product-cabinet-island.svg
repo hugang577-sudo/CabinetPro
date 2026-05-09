@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#f8f0e5"/>
+  <!-- Island cabinet (wider, lower) -->
+  <rect x="60" y="140" width="280" height="180" rx="4" fill="#c4a070" stroke="#8b6914" stroke-width="4"/>
+  <!-- Glass top -->
+  <rect x="55" y="130" width="290" height="15" rx="3" fill="#e8f0f4" opacity="0.7" stroke="#8b6914" stroke-width="2"/>
+  <!-- Front panels -->
+  <rect x="75" y="155" width="75" height="150" rx="3" fill="#d4b890" stroke="#8b6914" stroke-width="2"/>
+  <rect x="162" y="155" width="75" height="150" rx="3" fill="#d4b890" stroke="#8b6914" stroke-width="2"/>
+  <rect x="250" y="155" width="75" height="150" rx="3" fill="#d4b890" stroke="#8b6914" stroke-width="2"/>
+  <!-- Handles -->
+  <circle cx="112" cy="230" r="4" fill="#c8961e"/>
+  <circle cx="200" cy="230" r="4" fill="#c8961e"/>
+  <circle cx="287" cy="230" r="4" fill="#c8961e"/>
+  <!-- Base -->
+  <rect x="70" y="320" width="260" height="12" rx="2" fill="#a08060"/>
+  <text x="200" y="375" text-anchor="middle" font-family="system-ui" font-size="14" fill="#8b6914" opacity="0.6">Island Cabinet</text>
+</svg>

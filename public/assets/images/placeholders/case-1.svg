@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <rect width="600" height="450" fill="#f5ebe0"/>
+  <!-- Store interior scene -->
+  <rect x="50" y="80" width="500" height="300" rx="4" fill="#faf5ed"/>
+  <!-- Display windows on wall -->
+  <rect x="80" y="110" width="120" height="160" rx="4" fill="#d4b890" stroke="#8b6914" stroke-width="3"/>
+  <rect x="80" y="115" width="120" height="80" fill="#c8dce8" opacity="0.5"/>
+  <rect x="240" y="110" width="120" height="160" rx="4" fill="#d4b890" stroke="#8b6914" stroke-width="3"/>
+  <rect x="240" y="115" width="120" height="80" fill="#c8dce8" opacity="0.5"/>
+  <rect x="400" y="110" width="120" height="160" rx="4" fill="#d4b890" stroke="#8b6914" stroke-width="3"/>
+  <rect x="400" y="115" width="120" height="80" fill="#c8dce8" opacity="0.5"/>
+  <!-- Floor -->
+  <rect x="50" y="330" width="500" height="50" fill="#e8d8c0" opacity="0.5"/>
+  <text x="300" y="420" text-anchor="middle" font-family="system-ui" font-size="14" fill="#8b6914" opacity="0.6">Luxury Retail Store</text>
+</svg>

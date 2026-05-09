@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#ede4d8"/>
+  <rect x="100" y="50" width="200" height="280" rx="8" fill="none" stroke="#8b6914" stroke-width="5"/>
+  <!-- Arched top -->
+  <path d="M100 130 Q200 50 300 130" fill="none" stroke="#8b6914" stroke-width="5"/>
+  <rect x="108" y="135" width="184" height="187" fill="#c8dce8" opacity="0.5" rx="2"/>
+  <path d="M108 130 Q200 60 292 130 L292 135 L108 135 Z" fill="#c8dce8" opacity="0.4"/>
+  <!-- Handle -->
+  <circle cx="280" cy="230" r="6" fill="none" stroke="#c8961e" stroke-width="2"/>
+  <text x="200" y="370" text-anchor="middle" font-family="system-ui" font-size="14" fill="#8b6914" opacity="0.6">Brand Window</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8d5b7"/>
+      <stop offset="100%" style="stop-color:#c4a882"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <!-- Window frame -->
+  <rect x="250" y="80" width="300" height="290" rx="8" fill="none" stroke="#8b6914" stroke-width="6"/>
+  <line x1="400" y1="80" x2="400" y2="370" stroke="#8b6914" stroke-width="4"/>
+  <line x1="250" y1="225" x2="550" y2="225" stroke="#8b6914" stroke-width="4"/>
+  <!-- Glass reflection -->
+  <rect x="260" y="90" width="130" height="125" fill="#d4e8f0" opacity="0.5" rx="2"/>
+  <rect x="410" y="90" width="130" height="125" fill="#d4e8f0" opacity="0.5" rx="2"/>
+  <rect x="260" y="235" width="130" height="125" fill="#d4e8f0" opacity="0.5" rx="2"/>
+  <rect x="410" y="235" width="130" height="125" fill="#d4e8f0" opacity="0.5" rx="2"/>
+  <!-- Wood grain lines -->
+  <path d="M260 400 Q400 390 540 405" fill="none" stroke="#a07830" stroke-width="1" opacity="0.4"/>
+  <path d="M200 420 Q400 410 600 425" fill="none" stroke="#a07830" stroke-width="1" opacity="0.3"/>
+  <!-- Text -->
+  <text x="400" y="430" text-anchor="middle" font-family="system-ui" font-size="16" fill="#6b4e1a" opacity="0.7">Wooden Windows</text>
+</svg>

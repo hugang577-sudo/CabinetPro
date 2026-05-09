@@ -32,11 +32,13 @@ export default async function ProductsPage(props: ProductsPageProps) {
             href="/products/wooden-windows/"
             title={tHome('wooden_windows_title')}
             description={tHome('wooden_windows_desc')}
+            image="/assets/images/placeholders/category-wooden-windows.svg"
           />
           <CategoryCard
             href="/products/wooden-cabinets/"
             title={tHome('wooden_cabinets_title')}
             description={tHome('wooden_cabinets_desc')}
+            image="/assets/images/placeholders/category-wooden-cabinets.svg"
           />
         </div>
       </div>

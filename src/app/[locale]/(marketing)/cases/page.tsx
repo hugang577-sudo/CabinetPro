@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import Image from 'next/image';
 import { CTABanner } from '@/components/CTABanner';
 import { SectionHeading } from '@/components/SectionHeading';
 
@@ -23,12 +24,36 @@ export default async function CasesPage(props: CasesPageProps) {
   const t = await getTranslations({ locale, namespace: 'CasesPage' });
 
   const cases = [
-    { titleKey: 'case_1_title', descKey: 'case_1_desc' },
-    { titleKey: 'case_2_title', descKey: 'case_2_desc' },
-    { titleKey: 'case_3_title', descKey: 'case_3_desc' },
-    { titleKey: 'case_4_title', descKey: 'case_4_desc' },
-    { titleKey: 'case_5_title', descKey: 'case_5_desc' },
-    { titleKey: 'case_6_title', descKey: 'case_6_desc' },
+    {
+      titleKey: 'case_1_title',
+      descKey: 'case_1_desc',
+      image: '/assets/images/placeholders/case-1.svg',
+    },
+    {
+      titleKey: 'case_2_title',
+      descKey: 'case_2_desc',
+      image: '/assets/images/placeholders/case-2.svg',
+    },
+    {
+      titleKey: 'case_3_title',
+      descKey: 'case_3_desc',
+      image: '/assets/images/placeholders/case-3.svg',
+    },
+    {
+      titleKey: 'case_4_title',
+      descKey: 'case_4_desc',
+      image: '/assets/images/placeholders/case-4.svg',
+    },
+    {
+      titleKey: 'case_5_title',
+      descKey: 'case_5_desc',
+      image: '/assets/images/placeholders/case-5.svg',
+    },
+    {
+      titleKey: 'case_6_title',
+      descKey: 'case_6_desc',
+      image: '/assets/images/placeholders/case-6.svg',
+    },
   ] as const;
 
   return (
@@ -43,7 +68,14 @@ export default async function CasesPage(props: CasesPageProps) {
                 key={caseItem.titleKey}
                 className="group overflow-hidden rounded-xl border border-brand-100 bg-white shadow-sm transition hover:shadow-md"
               >
-                <div className="aspect-[4/3] bg-gradient-to-br from-brand-100 to-brand-200 transition group-hover:from-brand-200 group-hover:to-brand-300" />
+                <div className="relative aspect-[4/3] bg-brand-50">
+                  <Image
+                    src={caseItem.image}
+                    alt={t(caseItem.titleKey)}
+                    fill
+                    className="object-cover transition group-hover:scale-105"
+                  />
+                </div>
                 <div className="p-5">
                   <h3 className="font-bold text-brand-900">{t(caseItem.titleKey)}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-brand-600">
