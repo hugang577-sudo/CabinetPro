@@ -24,6 +24,7 @@ export const EditorPreview = (props: {
             src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80"
             alt="3D Cabinet Editor"
             fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover"
           />
           <div className="absolute inset-0 rounded-2xl ring-1 ring-white/10" />

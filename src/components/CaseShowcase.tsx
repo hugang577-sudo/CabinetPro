@@ -64,6 +64,7 @@ export const CaseShowcase = (props: {
                   src={caseItem.image}
                   alt={props.caseTitles[index] ?? ''}
                   fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 transition group-hover:opacity-100" />

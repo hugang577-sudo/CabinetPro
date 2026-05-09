@@ -3,6 +3,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Image from 'next/image';
 import { CTABanner } from '@/components/CTABanner';
 import { SectionHeading } from '@/components/SectionHeading';
+import { Link } from '@/libs/I18nNavigation';
+import { caseProjects } from '@/utils/cases';
 
 type CasesPageProps = {
   params: Promise<{ locale: string }>;
@@ -23,39 +25,6 @@ export default async function CasesPage(props: CasesPageProps) {
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'CasesPage' });
 
-  const cases = [
-    {
-      titleKey: 'case_1_title',
-      descKey: 'case_1_desc',
-      image: '/assets/images/placeholders/case-1.svg',
-    },
-    {
-      titleKey: 'case_2_title',
-      descKey: 'case_2_desc',
-      image: '/assets/images/placeholders/case-2.svg',
-    },
-    {
-      titleKey: 'case_3_title',
-      descKey: 'case_3_desc',
-      image: '/assets/images/placeholders/case-3.svg',
-    },
-    {
-      titleKey: 'case_4_title',
-      descKey: 'case_4_desc',
-      image: '/assets/images/placeholders/case-4.svg',
-    },
-    {
-      titleKey: 'case_5_title',
-      descKey: 'case_5_desc',
-      image: '/assets/images/placeholders/case-5.svg',
-    },
-    {
-      titleKey: 'case_6_title',
-      descKey: 'case_6_desc',
-      image: '/assets/images/placeholders/case-6.svg',
-    },
-  ] as const;
-
   return (
     <>
       <section className="py-20">
@@ -63,26 +32,44 @@ export default async function CasesPage(props: CasesPageProps) {
           <SectionHeading title={t('title')} subtitle={t('subtitle')} />
 
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {cases.map((caseItem) => (
-              <div
-                key={caseItem.titleKey}
-                className="group overflow-hidden rounded-xl border border-brand-100 bg-white shadow-sm transition hover:shadow-md"
+            {caseProjects.map((project) => (
+              <Link
+                key={project.slug}
+                href={`/cases/${project.slug}/`}
+                className="group overflow-hidden rounded-xl border border-brand-100 bg-white shadow-sm transition hover:shadow-lg"
               >
-                <div className="relative aspect-[4/3] bg-brand-50">
+                <div className="relative aspect-[4/3] overflow-hidden bg-brand-50">
                   <Image
-                    src={caseItem.image}
-                    alt={t(caseItem.titleKey)}
+                    src={project.coverImage}
+                    alt={t(project.titleKey)}
                     fill
-                    className="object-cover transition group-hover:scale-105"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition duration-500 group-hover:scale-105"
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 transition group-hover:opacity-100" />
                 </div>
                 <div className="p-5">
-                  <h3 className="font-bold text-brand-900">{t(caseItem.titleKey)}</h3>
+                  <h3 className="font-bold text-brand-900 transition group-hover:text-brand-600">
+                    {t(project.titleKey)}
+                  </h3>
                   <p className="mt-2 text-sm leading-relaxed text-brand-600">
-                    {t(caseItem.descKey)}
+                    {t(project.descKey)}
                   </p>
+                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-medium text-brand-500">
+                    View details
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 12 12"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    >
+                      <path d="M2 6h8M7 3l3 3-3 3" />
+                    </svg>
+                  </span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

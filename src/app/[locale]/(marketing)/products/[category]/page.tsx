@@ -70,6 +70,8 @@ export default async function ProductCategoryPage(props: CategoryPageProps) {
                   key={product.nameKey}
                   title={t(product.nameKey)}
                   image={product.image}
+                  href={`/products/${cat.slug}/${product.slug}/`}
+                  price={product.priceRange}
                 />
               ))}
             </ProductGrid>

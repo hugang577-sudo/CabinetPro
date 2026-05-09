@@ -28,9 +28,12 @@ export const MobileMenuButton = (props: { children: React.ReactNode }) => {
         </svg>
       </button>
       {open && (
-        <div className="absolute top-full left-0 w-full border-b border-brand-100 bg-white p-4 shadow-lg md:hidden">
+        <nav
+          aria-label="Mobile menu"
+          className="absolute top-full left-0 w-full border-b border-brand-100 bg-white p-4 shadow-lg md:hidden"
+        >
           {props.children}
-        </div>
+        </nav>
       )}
     </>
   );

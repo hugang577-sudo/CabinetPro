@@ -23,6 +23,9 @@ export const SiteHeader = () => {
       <Link href="/cases/" className="block py-2 text-brand-800 hover:text-brand-500 md:py-0">
         {t('cases_link')}
       </Link>
+      <Link href="/blog/" className="block py-2 text-brand-800 hover:text-brand-500 md:py-0">
+        {t('blog_link')}
+      </Link>
       <Link href="/about/" className="block py-2 text-brand-800 hover:text-brand-500 md:py-0">
         {t('about_link')}
       </Link>
@@ -48,6 +51,9 @@ export const SiteHeader = () => {
       </Link>
       <Link href="/cases/" className="block py-2 text-brand-800 hover:text-brand-500">
         {t('cases_link')}
+      </Link>
+      <Link href="/blog/" className="block py-2 text-brand-800 hover:text-brand-500">
+        {t('blog_link')}
       </Link>
       <Link href="/about/" className="block py-2 text-brand-800 hover:text-brand-500">
         {t('about_link')}

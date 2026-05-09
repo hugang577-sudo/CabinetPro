@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { Suspense } from 'react';
 import { CabinetEditorClient } from './_components/CabinetEditorClient';
 
 type CabinetEditorPageProps = {
@@ -22,7 +23,15 @@ export default async function CabinetEditorPage(props: CabinetEditorPageProps) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
-      <CabinetEditorClient />
+      <Suspense
+        fallback={
+          <div className="flex h-[60vh] items-center justify-center">
+            <div className="size-10 animate-spin rounded-full border-4 border-brand-200 border-t-brand-500" />
+          </div>
+        }
+      >
+        <CabinetEditorClient />
+      </Suspense>
     </div>
   );
 }

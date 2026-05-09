@@ -16,8 +16,9 @@ export const HeroSection = () => {
         muted
         loop
         playsInline
+        preload="metadata"
         poster="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1920&q=80"
-        className="absolute inset-0 hidden size-full object-cover opacity-40 lg:block"
+        className="absolute inset-0 hidden size-full object-cover opacity-40 motion-reduce:hidden lg:block"
       >
         <source
           src="https://videos.pexels.com/video-files/7578550/7578550-uhd_2560_1440_30fps.mp4"
@@ -31,6 +32,7 @@ export const HeroSection = () => {
           src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1200&q=80"
           alt="Wooden display cabinet"
           fill
+          sizes="100vw"
           className="object-cover opacity-30"
           priority
         />
@@ -112,7 +114,8 @@ export const HeroSection = () => {
       <motion.div
         animate={{ y: [0, 8, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 motion-reduce:animate-none"
+        aria-hidden="true"
       >
         <svg
           width="24"

@@ -4,6 +4,7 @@ import { CaseShowcase } from '@/components/CaseShowcase';
 import { CategoryCard } from '@/components/CategoryCard';
 import { CTABanner } from '@/components/CTABanner';
 import { EditorPreview } from '@/components/EditorPreview';
+import { FAQSection } from '@/components/FAQSection';
 import { HeroSection } from '@/components/HeroSection';
 import { PartnersSection } from '@/components/PartnersSection';
 import { SectionHeading } from '@/components/SectionHeading';
@@ -33,6 +34,28 @@ export default async function HomePage(props: HomePageProps) {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            name: 'CabinetPro',
+            description: 'Professional wooden display cabinet manufacturer',
+            url: 'https://cabinetpro.vercel.app',
+            logo: 'https://cabinetpro.vercel.app/favicon-32x32.png',
+            foundingDate: '2010',
+            numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50 },
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Guangzhou',
+              addressRegion: 'Guangdong',
+              addressCountry: 'CN',
+            },
+            sameAs: [],
+          }),
+        }}
+      />
       <HeroSection />
 
       <StatsBanner />
@@ -82,6 +105,8 @@ export default async function HomePage(props: HomePageProps) {
       <TestimonialsSection />
 
       <PartnersSection />
+
+      <FAQSection />
 
       <CTABanner />
     </>
